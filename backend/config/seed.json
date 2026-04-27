@@ -1,0 +1,491 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Catering Guests",
+    "Catering Reservations",
+    "Catering Rooms / Tables",
+    "Catering Service Orders",
+    "Catering Bills"
+  ],
+  "departments": [
+    "Hospitality Admin",
+    "Front Desk",
+    "Service Staff",
+    "Kitchen Manager"
+  ],
+  "records": [
+    {
+      "title": "Catering Food Order",
+      "description": "Guest Code: CG-2026-0001 | Name: Aarav Sharma | Category: Catering Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Catering Room Service Request",
+      "description": "Guest Code: CG-2026-0002 | Name: Diya Patel | Category: Catering Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Catering Table Booking",
+      "description": "Guest Code: CG-2026-0003 | Name: Rohan Mehta | Category: Catering Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Catering Guest Stay",
+      "description": "Guest Code: CG-2026-0004 | Name: Ananya Rao | Category: Catering Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Catering Food Order",
+      "description": "Guest Code: CG-2026-0005 | Name: Kabir Singh | Category: Catering Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Catering Room Service Request",
+      "description": "Guest Code: CG-2026-0006 | Name: Isha Nair | Category: Catering Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Catering Table Booking",
+      "description": "Guest Code: CG-2026-0007 | Name: Arjun Verma | Category: Catering Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Catering Guest Stay",
+      "description": "Guest Code: CG-2026-0008 | Name: Meera Iyer | Category: Catering Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Catering Food Order",
+      "description": "Guest Code: CG-2026-0009 | Name: Vivaan Joshi | Category: Catering Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Catering Room Service Request",
+      "description": "Guest Code: CG-2026-0010 | Name: Sara Khan | Category: Catering Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Confirm Reservation",
+      "amount": 100,
+      "note": "Confirm Reservation for catering management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Serve Order",
+      "amount": 200,
+      "note": "Serve Order for catering management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Close Guest Bill",
+      "amount": 300,
+      "note": "Close Guest Bill for catering management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "CateringGuest",
+      "plural": "Catering Guests",
+      "route": "/catering-guests",
+      "seed": [
+        {
+          "guestCode": "CG-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Catering Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "phone": "+91 9800000000",
+          "guestType": "Catering Operations",
+          "title": "Catering Food Order"
+        },
+        {
+          "guestCode": "CG-2026-0002",
+          "name": "Diya Patel",
+          "category": "Catering Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "phone": "+91 9800013791",
+          "guestType": "Catering Service",
+          "title": "Catering Room Service Request"
+        },
+        {
+          "guestCode": "CG-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Catering Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "phone": "+91 9800027582",
+          "guestType": "Catering Review",
+          "title": "Catering Table Booking"
+        },
+        {
+          "guestCode": "CG-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Catering Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "phone": "+91 9800041373",
+          "guestType": "Catering Support",
+          "title": "Catering Guest Stay"
+        },
+        {
+          "guestCode": "CG-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Catering Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "phone": "+91 9800055164",
+          "guestType": "Catering Operations",
+          "title": "Catering Food Order"
+        },
+        {
+          "guestCode": "CG-2026-0006",
+          "name": "Isha Nair",
+          "category": "Catering Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "phone": "+91 9800068955",
+          "guestType": "Catering Service",
+          "title": "Catering Room Service Request"
+        },
+        {
+          "guestCode": "CG-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Catering Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "phone": "+91 9800082746",
+          "guestType": "Catering Review",
+          "title": "Catering Table Booking"
+        },
+        {
+          "guestCode": "CG-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Catering Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "phone": "+91 9800096537",
+          "guestType": "Catering Support",
+          "title": "Catering Guest Stay"
+        },
+        {
+          "guestCode": "CG-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Catering Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "phone": "+91 9800110328",
+          "guestType": "Catering Operations",
+          "title": "Catering Food Order"
+        },
+        {
+          "guestCode": "CG-2026-0010",
+          "name": "Sara Khan",
+          "category": "Catering Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "phone": "+91 9800124119",
+          "guestType": "Catering Service",
+          "title": "Catering Room Service Request"
+        }
+      ]
+    },
+    {
+      "name": "CateringReservation",
+      "plural": "Catering Reservations",
+      "route": "/catering-reservations",
+      "seed": [
+        {
+          "reservationCode": "CR-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Catering Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "reservationNo": "CR-2026-0001",
+          "reservationDate": "2026-05-01",
+          "guestCount": 14,
+          "title": "Catering Food Order"
+        },
+        {
+          "reservationCode": "CR-2026-0002",
+          "name": "Diya Patel",
+          "category": "Catering Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "reservationNo": "CR-2026-0002",
+          "reservationDate": "2026-05-02",
+          "guestCount": 21,
+          "title": "Catering Room Service Request"
+        },
+        {
+          "reservationCode": "CR-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Catering Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "reservationNo": "CR-2026-0003",
+          "reservationDate": "2026-05-03",
+          "guestCount": 28,
+          "title": "Catering Table Booking"
+        },
+        {
+          "reservationCode": "CR-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Catering Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "reservationNo": "CR-2026-0004",
+          "reservationDate": "2026-05-04",
+          "guestCount": 35,
+          "title": "Catering Guest Stay"
+        },
+        {
+          "reservationCode": "CR-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Catering Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "reservationNo": "CR-2026-0005",
+          "reservationDate": "2026-05-05",
+          "guestCount": 42,
+          "title": "Catering Food Order"
+        },
+        {
+          "reservationCode": "CR-2026-0006",
+          "name": "Isha Nair",
+          "category": "Catering Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "reservationNo": "CR-2026-0006",
+          "reservationDate": "2026-05-06",
+          "guestCount": 49,
+          "title": "Catering Room Service Request"
+        }
+      ]
+    },
+    {
+      "name": "CateringRoomOrTable",
+      "plural": "Catering Rooms / Tables",
+      "route": "/catering-rooms-tables",
+      "seed": [
+        {
+          "roomOrTableCode": "CR/T-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Catering Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "unitCode": "CR/T-2026-0001",
+          "capacity": "Pune",
+          "availability": "Active",
+          "title": "Catering Food Order"
+        },
+        {
+          "roomOrTableCode": "CR/T-2026-0002",
+          "name": "Diya Patel",
+          "category": "Catering Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "unitCode": "CR/T-2026-0002",
+          "capacity": "Mumbai",
+          "availability": "Pending Review",
+          "title": "Catering Room Service Request"
+        },
+        {
+          "roomOrTableCode": "CR/T-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Catering Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "unitCode": "CR/T-2026-0003",
+          "capacity": "Bengaluru",
+          "availability": "Approved",
+          "title": "Catering Table Booking"
+        },
+        {
+          "roomOrTableCode": "CR/T-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Catering Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "unitCode": "CR/T-2026-0004",
+          "capacity": "Hyderabad",
+          "availability": "In Progress",
+          "title": "Catering Guest Stay"
+        },
+        {
+          "roomOrTableCode": "CR/T-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Catering Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "unitCode": "CR/T-2026-0005",
+          "capacity": "Ahmedabad",
+          "availability": "Closed",
+          "title": "Catering Food Order"
+        },
+        {
+          "roomOrTableCode": "CR/T-2026-0006",
+          "name": "Isha Nair",
+          "category": "Catering Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "unitCode": "CR/T-2026-0006",
+          "capacity": "Jaipur",
+          "availability": "Escalated",
+          "title": "Catering Room Service Request"
+        }
+      ]
+    },
+    {
+      "name": "CateringServiceOrder",
+      "plural": "Catering Service Orders",
+      "route": "/catering-service-orders",
+      "seed": [
+        {
+          "serviceOrderCode": "CSO-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Catering Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "orderNo": "CSO-2026-0001",
+          "orderType": "Catering Operations",
+          "orderValue": 1250,
+          "title": "Catering Food Order"
+        },
+        {
+          "serviceOrderCode": "CSO-2026-0002",
+          "name": "Diya Patel",
+          "category": "Catering Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "orderNo": "CSO-2026-0002",
+          "orderType": "Catering Service",
+          "orderValue": 2500,
+          "title": "Catering Room Service Request"
+        },
+        {
+          "serviceOrderCode": "CSO-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Catering Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "orderNo": "CSO-2026-0003",
+          "orderType": "Catering Review",
+          "orderValue": 3750,
+          "title": "Catering Table Booking"
+        },
+        {
+          "serviceOrderCode": "CSO-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Catering Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "orderNo": "CSO-2026-0004",
+          "orderType": "Catering Support",
+          "orderValue": 5000,
+          "title": "Catering Guest Stay"
+        },
+        {
+          "serviceOrderCode": "CSO-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Catering Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "orderNo": "CSO-2026-0005",
+          "orderType": "Catering Operations",
+          "orderValue": 6250,
+          "title": "Catering Food Order"
+        },
+        {
+          "serviceOrderCode": "CSO-2026-0006",
+          "name": "Isha Nair",
+          "category": "Catering Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "orderNo": "CSO-2026-0006",
+          "orderType": "Catering Service",
+          "orderValue": 7500,
+          "title": "Catering Room Service Request"
+        }
+      ]
+    },
+    {
+      "name": "CateringBill",
+      "plural": "Catering Bills",
+      "route": "/catering-bills",
+      "seed": [
+        {
+          "billCode": "CB-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Catering Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "billNo": "CB-2026-0001",
+          "amount": 1250,
+          "paymentStatus": "Active",
+          "title": "Catering Food Order"
+        },
+        {
+          "billCode": "CB-2026-0002",
+          "name": "Diya Patel",
+          "category": "Catering Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "billNo": "CB-2026-0002",
+          "amount": 2500,
+          "paymentStatus": "Pending Review",
+          "title": "Catering Room Service Request"
+        },
+        {
+          "billCode": "CB-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Catering Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "billNo": "CB-2026-0003",
+          "amount": 3750,
+          "paymentStatus": "Approved",
+          "title": "Catering Table Booking"
+        },
+        {
+          "billCode": "CB-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Catering Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "billNo": "CB-2026-0004",
+          "amount": 5000,
+          "paymentStatus": "In Progress",
+          "title": "Catering Guest Stay"
+        },
+        {
+          "billCode": "CB-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Catering Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "billNo": "CB-2026-0005",
+          "amount": 6250,
+          "paymentStatus": "Closed",
+          "title": "Catering Food Order"
+        },
+        {
+          "billCode": "CB-2026-0006",
+          "name": "Isha Nair",
+          "category": "Catering Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "billNo": "CB-2026-0006",
+          "amount": 7500,
+          "paymentStatus": "Escalated",
+          "title": "Catering Room Service Request"
+        }
+      ]
+    }
+  ]
+}
